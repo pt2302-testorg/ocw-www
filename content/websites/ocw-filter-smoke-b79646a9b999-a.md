@@ -3,7 +3,7 @@ _build:
   list: true
   render: false
 content_type: website
-course_description: Initial test description
+course_description: Updated test description
 draft: true
 hide_download: false
 title: Temporary filter smoke test A
